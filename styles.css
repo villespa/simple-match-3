@@ -1,0 +1,128 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+    background-color: #383736;
+}
+
+#aplicacion {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+h1, h2 {
+    color: #ffffff;
+}
+
+#informacion-partida {
+    color: #ffffff;
+}
+
+#niveles {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 10px;
+    margin: 20px 0;
+    align-items: center;
+    justify-content: center;
+}
+
+.boton-nivel {
+    width: 100px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border: none;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.164);
+    cursor: pointer;
+    background-color: rgb(14, 195, 195);
+    justify-content: center;
+    justify-content: flex-start
+}
+
+.boton-nivel:hover {
+    background-color: rgb(0, 133, 133);
+}
+
+#informacion {
+    margin: 20px 0;
+}
+
+#informacion span {
+    margin: 0 20px;
+    font-weight: bold;
+}
+
+#tablero {
+    margin: 20px auto;
+    border: 1px solid #333;
+    padding: 5px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    width: 200px;
+}
+
+.ficha {
+    width: 32px;
+    height: 32px;
+    margin: 0;
+    cursor: pointer;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: white;
+    text-shadow: 1px 1px 1px black;
+}
+
+.ficha.tipo-0 { background: #FF4444; }
+.ficha.tipo-1 { background: #4444FF; }
+.ficha.tipo-2 { background: #44FF44; } 
+.ficha.tipo-3 { background: #FFFF44; }
+.ficha.tipo-4 { background: #FF8844; }
+.ficha.tipo-5 { background: #FF44FF; }
+
+button {
+    width: 100px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border: none;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.164);
+    cursor: pointer;
+    background-color: rgb(14, 195, 195);
+    justify-content: center;
+    justify-content: flex-start
+}
+
+button:hover {
+    background-color: rgb(0, 133, 133);
+}
+
+.oculto {
+    display: none;
+}
+
+#controles-fin {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+#controles-fin button {
+    width: 200px;
+    height: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    margin: 0;
+}

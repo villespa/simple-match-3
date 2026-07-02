@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Juego Match-3</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="scripts.js" defer></script>
+</head>
+<body>
+    <div id="encabezado">
+        <h1>
+            Juego Match-3
+        </h1>
+        <h2>
+            Selecione un nivel
+        </h2>
+    </div>
+    <div id="niveles">
+        <button class="boton-nivel" data-nivel="1">Nivel 1</button>
+        <button class="boton-nivel" data-nivel="2">Nivel 2</button>
+        <button class="boton-nivel" data-nivel="3">Nivel 3</button>
+        <button class="boton-nivel" data-nivel="4">Nivel 4</button>
+        <button class="boton-nivel" data-nivel="5">Nivel 5</button>
+        <button class="boton-nivel" data-nivel="6">Nivel 6</button>
+        <button class="boton-nivel" data-nivel="7">Nivel 7</button>
+        <button class="boton-nivel" data-nivel="8">Nivel 8</button>
+        <button class="boton-nivel" data-nivel="9">Nivel 9</button>
+        <button class="boton-nivel" data-nivel="10">Nivel 10</button>
+        <button class="boton-nivel" data-nivel="11">Nivel 11</button>
+        <button class="boton-nivel" data-nivel="12">Nivel 12</button>
+        <button class="boton-nivel" data-nivel="13">Nivel 13</button>
+        <button class="boton-nivel" data-nivel="14">Nivel 14</button>
+        <button class="boton-nivel" data-nivel="15">Nivel 15</button>
+        <button class="boton-nivel" data-nivel="16">Nivel 16</button>
+    </div>
+
+    <div id="juego" class="oculto">
+        <div id="informacion-partida">
+            <span>Nivel: <span id="nivel-actual">0</span></span>
+            <span>Movimientos: <span id="movimientos-actuales">0</span></span>
+            <span>Puntos: <span id="puntos-actuales">0</span></span>
+            <span>Puntos objetivo: <span id="puntaje-objetivo">0</span></span>
+        </div>
+
+        <div>
+            <div id="tablero-10x12" class="tablero-oculto"></div>
+            <div id="tablero-8x10" class="tablero-oculto"></div>
+            <div id="tablero-6x6" class="tablero-oculto"></div>
+        </div>
+        <div id="controles">
+            <button id="boton-volver">Volver al Menú</button>
+        </div>
+    </div>
+</html>
